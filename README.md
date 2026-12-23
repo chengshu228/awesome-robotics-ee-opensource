@@ -1,17 +1,16 @@
+[**简体中文**](https://github.com/chengshu228/awesome-robotics-ee-opensource/blob/main/README.md)　|　[English](https://github.com/chengshu228/awesome-robotics-ee-opensource/blob/main/README.en.md)
+
 # 机器人/嵌入式系统/人工智能开源项目列表
 
 > **Fork 导读** · 这份中文开源资源清单由[云飞机器人实验室](https://github.com/yfrobotics/awesome-robotics-ee-opensource)维护。做机器人项目时，可按任务直接进入对应小节。
 >
 > [具身智能与 VLA](#11-具身智能与vla大模型) · [人形与足式机器人](#12-人形与足式机器人) · [机械臂与抓取](#13-机械臂抓取与操作) · [感知与定位](#16-slam感知与状态估计) · [仿真与遥操作](#17-仿真数据集与遥操作)
->
-> *A fork of a curated directory covering robotics, embedded systems, computer architecture and machine learning.*
 
 - 本页面收录优秀的机器人、嵌入式系统、人工智能相关的开源项目。
 - 目前仅收录中文开源及华人发起的项目。
 - 本列表由 云飞机器人实验室 ( [B站](https://space.bilibili.com/493264461) \| [知乎](https://www.zhihu.com/column/yfworld) \| [博客](https://yfrobotics.github.io/) \| [YouTube](https://www.youtube.com/@yfrobotics) \| [Instagram](https://www.instagram.com/yfrobotics/) ) 长期维护与更新。
 - 该列表的宽屏网页版见：[https://automaticdai.github.io/awesome-robotics-ee-opensource/](https://automaticdai.github.io/awesome-robotics-ee-opensource/)。
 - 欢迎贡献：如果你希望推荐别的项目加入该列表，可以在项目的 [GitHub](https://github.com/yfrobotics/awesome-robotics-ee-opensource) 上 [commit issue](https://github.com/yfrobotics/awesome-robotics-ee-opensource/issues) 或者 clone & pull request。
-
 
 ## 1. 机器人项目 | Robots
 
@@ -150,7 +149,6 @@
 | MaixPy                             | 矽递科技 (Sipeed)        | [GitHub](https://github.com/sipeed/MaixPy)                    | 基于RISC-V平台的MicroPython实现，支持K210/K230等芯片上的嵌入式机器视觉与AI推理。  |
 
 ## 3. 处理器架构及操作系统 | Arch & OS
-
 
 | 项目名称                    | 发起人/作者   | 项目地址                                             | 项目介绍                                                     |
 | --------------------------- | ------------- | ---------------------------------------------------- | ------------------------------------------------------------ |
